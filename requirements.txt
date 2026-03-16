@@ -1,0 +1,21 @@
+# === News Sources ===
+feedparser==6.0.11             # Parses RSS/Atom feeds from BBC, Reuters, AP, NPR — no API key required
+httpx==0.27.2                  # Async-capable HTTP client used to call NewsAPI and Guardian REST endpoints
+beautifulsoup4==4.12.3         # Scrapes and parses full article HTML when API content is truncated
+lxml==5.3.0                    # High-performance C-based HTML/XML parser; used as BeautifulSoup's backend
+
+# === Gemini LLM ===
+google-generativeai==0.8.3     # Official Google Gemini Python SDK; used to call Gemini 1.5 Flash for blog generation
+
+# === Backend ===
+fastapi==0.115.0               # Modern async web framework; provides REST API endpoints and auto Swagger UI at /docs
+uvicorn[standard]==0.30.6      # ASGI server that runs FastAPI; [standard] includes websocket + performance extras
+sqlalchemy==2.0.35             # ORM for defining BlogPost model and querying SQLite (or any SQL DB)
+python-dotenv==1.0.1           # Loads environment variables from .env file (API keys, DB URL, config)
+pydantic==2.9.2                # Data validation library used internally by FastAPI for request/response schemas
+
+# === Scheduler ===
+apscheduler==3.10.4            # Background job scheduler; triggers the news agent every 30 minutes automatically
+
+# === Azure Deployment ===
+gunicorn==23.0.0               # Production WSGI server; used instead of uvicorn when deploying to Azure App Service

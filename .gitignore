@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Node / React
+node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Azure
+.azure/
+*.zip
